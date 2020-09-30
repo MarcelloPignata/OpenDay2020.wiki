@@ -1,5 +1,11 @@
 Capo progetto: Pignata Marcello <br>
-Vice:
+Vice: Elezi Ferialdo
 <br><br><br>
-Idee progetto:
-
+Proposte di idee progetto:
+<br>
+<ul>
+  <li>Utilizzo app Android</li>
+  <li>Componenti hardware</li>
+  <li>Comunicazione tramite web / bluetooth</li>
+  <li>Braccio robotico?</li>
+</ul>
