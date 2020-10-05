@@ -8,4 +8,5 @@ Proposte di idee progetto:
   <li>Componenti hardware</li>
   <li>Comunicazione tramite web / bluetooth</li>
   <li>Braccio robotico?</li>
+  <li>joystick?</li>
 </ul>
