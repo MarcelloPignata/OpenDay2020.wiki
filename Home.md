@@ -19,7 +19,7 @@
 
 <br>
 
-<b>Pianificazione</b> WIP:
+<b>Pianificazione</b> : WIP
 
 <br>
 
