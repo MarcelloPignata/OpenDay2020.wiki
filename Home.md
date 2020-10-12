@@ -1,12 +1,28 @@
 Capo progetto: Pignata Marcello <br>
 Vice: Elezi Ferialdo
-<br><br><br>
-Proposte di idee progetto:
-<br>
-<ul>
-  <li>Utilizzo app Android</li>
-  <li>Componenti hardware</li>
-  <li>Comunicazione tramite web / bluetooth</li>
-  <li>Braccio robotico?</li>
-  <li>joystick?</li>
-</ul>
+<br><br><br><br><br>
+
+
+
+Descrizione generale del progetto : Il progetto consiste nella costruzione e programmazione di un joystick di tipo arcade da utilizzare per giochi da cabinato, (es. picchiaduro, shoot 'em up, platform etc...)<br><br>
+
+Scopo del progetto e utenza : Lo scopo del progetto è la dimostrazione e l'utilizzo del suddetto joystick durante la giornata dell'Open Day 2020 dell'istituto Jean Monnet, il target di utenti sono i ragazzi di terza media che visiteranno l'istituto durante la suddetta giornata<br><br>
+
+Prodotto finale : Joystick di tipo arcade, composto da due postazioni da 4 pulsanti e 1 joystick analogico ciascuna, collegabile ad un computer tramite un cavo USB <br><br>
+
+Pianificazione (fasi per arrivare al prodotto finale) :<br><br>
+
+Software (strumenti di sviluppo): Arduino IDE<br><br>
+
+Hardware necessario : <ul>
+  <li>1 Arduino</li>
+  <li>1 Breadboard</li>
+  <li>8 Bottoni</li>
+  <li>2 Joystick</li>
+</ul><br><br>
+
+Tempi (milestone) : <br><br>
+
+Budget : 30€<br><br>
+
+Organizzazione :
