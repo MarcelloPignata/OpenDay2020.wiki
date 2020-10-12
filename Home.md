@@ -1,5 +1,5 @@
-Capo progetto: Pignata Marcello <br>
-Vice: Elezi Ferialdo
+<b>Capo progetto</b>: Pignata Marcello <br>
+<b>Vice</b>: Elezi Ferialdo
 <br><br><br>
 
 
