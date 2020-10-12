@@ -1,10 +1,9 @@
 Capo progetto: Pignata Marcello <br>
 Vice: Elezi Ferialdo
-<br><br><br><br><br>
+<br><br><br>
 
 
-
-Descrizione generale del progetto : Il progetto consiste nella costruzione e programmazione di un joystick di tipo arcade da utilizzare per giochi da cabinato, (es. picchiaduro, shoot 'em up, platform etc...)<br><br>
+<b>Descrizione del progetto</b> : Il progetto consiste nella costruzione e programmazione di un joystick di tipo arcade da utilizzare per giochi da cabinato, (es. picchiaduro, shoot 'em up, platform etc...)<br><br>
 
 Scopo del progetto e utenza : Lo scopo del progetto è la dimostrazione e l'utilizzo del suddetto joystick durante la giornata dell'Open Day 2020 dell'istituto Jean Monnet, il target di utenti sono i ragazzi di terza media che visiteranno l'istituto durante la suddetta giornata<br><br>
 
