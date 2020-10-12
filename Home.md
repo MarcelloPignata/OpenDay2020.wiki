@@ -31,6 +31,7 @@ Vice: Elezi Ferialdo
   <li>1 Breadboard</li>
   <li>8 Bottoni</li>
   <li>2 Joystick</li>
+  <li>Cavi jumper q.b.</li>
 </ul>
 
 <br>
