@@ -3,25 +3,42 @@ Vice: Elezi Ferialdo
 <br><br><br>
 
 
-<b>Descrizione del progetto</b> : Il progetto consiste nella costruzione e programmazione di un joystick di tipo arcade da utilizzare per giochi da cabinato, (es. picchiaduro, shoot 'em up, platform etc...)<br><br>
+<b>Descrizione del progetto</b> : Il progetto consiste nella costruzione e programmazione di un joystick di tipo arcade da utilizzare per giochi da cabinato (es. picchiaduro, shoot 'em up, platform etc...).
 
-Scopo del progetto e utenza : Lo scopo del progetto è la dimostrazione e l'utilizzo del suddetto joystick durante la giornata dell'Open Day 2020 dell'istituto Jean Monnet, il target di utenti sono i ragazzi di terza media che visiteranno l'istituto durante la suddetta giornata<br><br>
+<br><br>
 
-Prodotto finale : Joystick di tipo arcade, composto da due postazioni da 4 pulsanti e 1 joystick analogico ciascuna, collegabile ad un computer tramite un cavo USB <br><br>
+<b>Scopo del progetto</b> : Lo scopo del progetto è la dimostrazione e l'utilizzo del suddetto joystick durante la giornata dell'Open Day 2020 dell'istituto Jean Monnet.
 
-Pianificazione (fasi per arrivare al prodotto finale) :<br><br>
+<br><br>
 
-Software (strumenti di sviluppo): Arduino IDE<br><br>
+<b>Utenza</b> : il target di utenti sono i ragazzi di terza media che visiteranno l'istituto durante la suddetta giornata.
 
-Hardware necessario : <ul>
-  <li>1 Arduino</li>
+<br><br>
+
+Prodotto finale : Joystick di tipo arcade, composto da due postazioni da 4 pulsanti e 1 joystick analogico ciascuna, collegabile ad un computer tramite un cavo USB
+
+<br><br>
+
+Pianificazione (fasi per arrivare al prodotto finale) :
+
+<br><br>
+
+Software : Arduino IDE
+
+<br><br>
+
+Hardware necessario : <ul> <li>1 Arduino</li>
   <li>1 Breadboard</li>
   <li>8 Bottoni</li>
   <li>2 Joystick</li>
 </ul><br><br>
 
-Tempi (milestone) : <br><br>
+Tempi (milestone) : 
 
-Budget : 30€<br><br>
+<br><br>
+
+Budget : 30€
+
+<br><br>
 
 Organizzazione :
