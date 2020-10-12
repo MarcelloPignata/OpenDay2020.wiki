@@ -19,7 +19,7 @@ Vice: Elezi Ferialdo
 
 <br>
 
-<b>Pianificazione</b> (fasi per arrivare al prodotto finale) :
+<b>Pianificazione</b> WIP:
 
 <br>
 
@@ -35,7 +35,7 @@ Vice: Elezi Ferialdo
 
 <br>
 
-<b>Milestone</b> : 
+<b>Milestone</b> : WIP
 
 <br>
 
@@ -43,4 +43,4 @@ Vice: Elezi Ferialdo
 
 <br>
 
-<b>Organizzazione</b> :
+<b>Organizzazione</b> : WIP
