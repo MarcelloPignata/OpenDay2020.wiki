@@ -15,19 +15,19 @@ Vice: Elezi Ferialdo
 
 <br>
 
-Prodotto finale : Joystick di tipo arcade, composto da due postazioni da 4 pulsanti e 1 joystick analogico ciascuna, collegabile ad un computer tramite un cavo USB
+<b>Prodotto finale</b> : Joystick di tipo arcade, composto da due postazioni da 4 pulsanti e 1 joystick analogico ciascuna, collegabile ad un computer tramite un cavo USB
 
 <br>
 
-Pianificazione (fasi per arrivare al prodotto finale) :
+<b>Pianificazione</b> (fasi per arrivare al prodotto finale) :
 
 <br>
 
-Software : Arduino IDE
+<b>Software necessario</b> : Arduino IDE
 
 <br>
 
-Hardware necessario : <ul> <li>1 Arduino</li>
+<b>Hardware necessario</b> : <ul> <li>1 Arduino</li>
   <li>1 Breadboard</li>
   <li>8 Bottoni</li>
   <li>2 Joystick</li>
@@ -35,12 +35,12 @@ Hardware necessario : <ul> <li>1 Arduino</li>
 
 <br>
 
-Tempi (milestone) : 
+<b>Milestone</b> : 
 
 <br>
 
-Budget : 30€
+<b>Budget</b> : 30€
 
 <br>
 
-Organizzazione :
+<b>Organizzazione</b> :
