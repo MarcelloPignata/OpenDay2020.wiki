@@ -36,7 +36,8 @@
 
 <br>
 
-<b>Milestone</b> : WIP
+<b>Milestone</b> : <ul> <li><b>12 Dicembre</b> Consegna progetto</li>
+</ul>
 
 <br>
 
