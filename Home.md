@@ -36,7 +36,12 @@
 
 <br>
 
-<b>Milestone</b> : <ul> <li><b>12 Dicembre</b> Consegna progetto</li>
+<b>Milestone</b> : <ul> 
+<li><b>1 Novembre</b> Acquisizione componenti</li>
+<li><b>15 Novembre</b> Sviluppo prototipo base</li>
+<li><b>30 Novembre</b> Sviluppo prototipo finale</li>
+<li><b>5 Dicembre</b> Sviluppo prodotto finale</li>
+<li><b>12 Dicembre</b> Consegna progetto</li>
 </ul>
 
 <br>
