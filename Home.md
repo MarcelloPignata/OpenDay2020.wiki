@@ -31,13 +31,12 @@
 
 <br>
 
-<b>Milestone</b> : <ul> 
-<li><b>1 Novembre</b> Acquisizione componenti</li>
+<b>Milestone</b> : <ul>
 </ul>
 
 <br>
 
-<b>Budget</b> : 30€
+<b>Budget</b> : 0€
 
 <br>
 
