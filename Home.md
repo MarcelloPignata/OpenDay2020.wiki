@@ -3,19 +3,19 @@
 <br><br><br>
 
 
-<b>Descrizione del progetto</b> : Il progetto consiste nella costruzione e programmazione di un joystick di tipo arcade da utilizzare per giochi da cabinato (es. picchiaduro, shoot 'em up, platform etc...).
+<b>Descrizione del progetto</b> : Il progetto consiste nella produzione di un sistema atto alla prenotazione di camere da letto in affitto
 
 <br>
 
-<b>Scopo del progetto</b> : Lo scopo del progetto è la dimostrazione e l'utilizzo del suddetto joystick durante la giornata dell'Open Day 2020 dell'istituto Jean Monnet.
+<b>Scopo del progetto</b> : Lo scopo del progetto è la dimostrazione e l'utilizzo del suddetto sistema durante la giornata dell'Open Day 2020 dell'istituto Jean Monnet.
 
 <br>
 
-<b>Utenza</b> : il target di utenti sono i ragazzi di terza media che visiteranno l'istituto durante la suddetta giornata.
+<b>Utenza</b> : Il target di utenti sono i ragazzi di terza media che visiteranno l'istituto durante la suddetta giornata.
 
 <br>
 
-<b>Prodotto finale</b> : Joystick di tipo arcade, composto da due postazioni da 4 pulsanti e 1 joystick analogico ciascuna, collegabile ad un computer tramite un cavo USB
+<b>Prodotto finale</b> : Il prodotto finale consiste in un sistema suddiviso in due parti; Una interfaccia web, sulla quale gli amministratori della piattaforma saranno in grado di visualizzare le prenotazioni degli utenti e di aggiungere / rimuovere stanze in affitto, con le loro relative informazioni (titolo, descrizione, indirizzo, prezzo, foto, disponibilità, contatti, etc...), e una applicazione android, sulla quale gli utenti saranno in grado di visualizzare e prenotare le stanze disponibili e le loro relative informazioni.
 
 <br>
 
@@ -23,25 +23,16 @@
 
 <br>
 
-<b>Software necessario</b> : Arduino IDE
-
-<br>
-
-<b>Hardware necessario</b> : <ul> <li>1 Arduino</li>
-  <li>1 Breadboard</li>
-  <li>8 Bottoni</li>
-  <li>2 Joystick</li>
-  <li>Cavi jumper q.b.</li>
+<b>Software necessario</b> : <ul> 
+<li>Android Studio</li>
+<li>Servizio di webhost</li>
+<li>IDE di web development</li>
 </ul>
 
 <br>
 
 <b>Milestone</b> : <ul> 
 <li><b>1 Novembre</b> Acquisizione componenti</li>
-<li><b>15 Novembre</b> Sviluppo prototipo base</li>
-<li><b>30 Novembre</b> Sviluppo prototipo finale</li>
-<li><b>5 Dicembre</b> Sviluppo prodotto finale</li>
-<li><b>12 Dicembre</b> Consegna progetto</li>
 </ul>
 
 <br>
