@@ -31,7 +31,7 @@
 
 <br>
 
-<b>Milestone</b> : <ul>
+<b>Milestone</b> : WIP<ul>
 </ul>
 
 <br>
