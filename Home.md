@@ -15,7 +15,8 @@
 
 <br>
 
-<b>Prodotto finale</b> : Il prodotto finale consiste in un sistema suddiviso in due parti; Una interfaccia web, sulla quale gli amministratori della piattaforma saranno in grado di visualizzare le prenotazioni degli utenti e di aggiungere / rimuovere stanze in affitto, con le loro relative informazioni (titolo, descrizione, indirizzo, prezzo, foto, disponibilità, contatti, etc...), e una applicazione android, sulla quale gli utenti saranno in grado di visualizzare e prenotare le stanze disponibili e le loro relative informazioni.
+<b>Prodotto finale</b> : Il prodotto finale consiste in un sistema suddiviso in due parti; Una <a href="http://monet.altervista.org/">interfaccia web</a>, sulla quale gli amministratori della piattaforma saranno in grado di visualizzare le prenotazioni degli utenti e di aggiungere / rimuovere stanze in affitto, con le loro relative informazioni (titolo, descrizione, indirizzo, prezzo, foto, disponibilità, contatti, etc...), e una applicazione android, sulla quale gli utenti saranno in grado di visualizzare e prenotare le stanze disponibili e le loro relative informazioni.
+
 
 <br>
 
